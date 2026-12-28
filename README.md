@@ -113,20 +113,11 @@ The screenshots below are included in the repository under `screenshots/`.
 
 ![Student Notes Manager View Notes page](screenshots/view-notes.png)
 
-## Publish to GitHub
+## GitHub repository
 
-1. Create a **public** repository named `student-notes-manager`.
-2. Add the description: *A simple Student Notes Manager web application built using HTML, CSS, JavaScript, Python Flask and SQLite. It allows students to add, view and delete their study notes.*
-3. From this project folder, run:
-   ```bash
-   git init
-   git add app.py templates/ static/ screenshots/ README.md requirements.txt .gitignore
-   git commit -m "Build Student Notes Manager"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/student-notes-manager.git
-   git push -u origin main
-   ```
-4. Replace `YOUR-USERNAME` with the GitHub account that owns the repository. Add screenshots and fill in the team contribution table before calling the repository complete.
+The project is published as a public repository at <https://github.com/shraddhanaikwade8-stack/student-notes-manager>. Its default branch is `main`, and the repository description is: *A simple Student Notes Manager web application built using HTML, CSS, JavaScript, Python Flask and SQLite. It allows students to add, view and delete their study notes.*
+
+The screenshots are included in the repository. Before submitting this as a team assignment, replace the sample rows in the team contribution table above with the real team members and their actual contributions.
 
 ## Notes for maintainers
 
